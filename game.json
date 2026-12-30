@@ -1,0 +1,27 @@
+{
+  "kitId": "boxing",
+  "title": "Pier 9 Boxing",
+  "locale": "en",
+  "seed": 9017,
+  "config": {
+    "ringName": "Nico",
+    "rounds": 3,
+    "roundSeconds": 30,
+    "crossFrames": 16,
+    "bodyDrain": 18,
+    "recovery": 20,
+    "rivalPressure": "pro",
+    "coach": true
+  },
+  "scripts": [
+    "src/kits/combat/component.js",
+    "src/kits/boxing/words.js",
+    "src/kits/boxing/bout.js",
+    "src/kits/boxing/art.js",
+    "src/kits/boxing/ringside.js",
+    "src/kits/boxing/game.js"
+  ],
+  "slots": [
+    "harbor"
+  ]
+}
