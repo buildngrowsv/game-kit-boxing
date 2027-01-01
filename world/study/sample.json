@@ -1,0 +1,139 @@
+{
+  "game": "boxing",
+  "study": "https://genflick.com/blog/research/pier-9-first-person-boxing-animation",
+  "revision": "Pier 9 Boxing · build 9, first round",
+  "protocol": "From each opening exchange keep the opponent’s first cross cue through the first score. Event columns are simulation tick, side (0 for Nico and 1 for Teo), ruling and points. Compare dry and wet keyboard play with early and late portrait taps.",
+  "limits": "These counts are elapsed game ticks from observed events. They establish the order of cue, contact and score. They do not measure a player’s reaction time or a device’s input delay.",
+  "observations": {
+    "exchanges": [
+      {
+        "view": "ringside",
+        "events": [
+          [
+            58,
+            1,
+            "tell",
+            0
+          ],
+          [
+            95,
+            0,
+            "slip",
+            0
+          ],
+          [
+            114,
+            0,
+            "counter",
+            5
+          ]
+        ]
+      },
+      {
+        "view": "rain",
+        "events": [
+          [
+            58,
+            1,
+            "tell",
+            0
+          ],
+          [
+            95,
+            0,
+            "slip",
+            0
+          ],
+          [
+            114,
+            0,
+            "counter",
+            5
+          ]
+        ]
+      },
+      {
+        "view": "early tap",
+        "events": [
+          [
+            58,
+            1,
+            "tell",
+            0
+          ],
+          [
+            95,
+            0,
+            "slip",
+            0
+          ],
+          [
+            115,
+            0,
+            "counter",
+            5
+          ]
+        ]
+      },
+      {
+        "view": "late tap",
+        "events": [
+          [
+            58,
+            1,
+            "tell",
+            0
+          ],
+          [
+            95,
+            1,
+            "hit",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "view": "ringside",
+      "cueToContact": 37,
+      "contact": "slip",
+      "contactToScore": 19,
+      "points": [
+        5,
+        0
+      ]
+    },
+    {
+      "view": "rain",
+      "cueToContact": 37,
+      "contact": "slip",
+      "contactToScore": 19,
+      "points": [
+        5,
+        0
+      ]
+    },
+    {
+      "view": "early tap",
+      "cueToContact": 37,
+      "contact": "slip",
+      "contactToScore": 20,
+      "points": [
+        5,
+        0
+      ]
+    },
+    {
+      "view": "late tap",
+      "cueToContact": 37,
+      "contact": "hit",
+      "contactToScore": 0,
+      "points": [
+        0,
+        3
+      ]
+    }
+  ]
+}

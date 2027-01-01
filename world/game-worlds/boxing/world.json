@@ -1,0 +1,480 @@
+{
+  "id": "boxing",
+  "version": "1.0.0",
+  "title": {
+    "en": "Pier 9 Boxing",
+    "de": "Boxen am Pier 9",
+    "es": "Boxeo en el muelle 9",
+    "fr": "Boxe au quai 9",
+    "it": "Pugilato al molo 9",
+    "pt-BR": "Boxe no píer 9",
+    "nl": "Boksen op pier 9",
+    "pl": "Boks na molo 9",
+    "tr": "İskele 9 Boks",
+    "ar": "ملاكمة الرصيف 9",
+    "id": "Tinju Dermaga 9",
+    "ja": "第9埠頭のボクシング",
+    "ko": "9번 부두 복싱",
+    "th": "มวยท่าเรือ 9",
+    "vi": "Quyền Anh Bến Tàu 9",
+    "zh-TW": "九號碼頭拳擊賽"
+  },
+  "settings": [
+    {
+      "key": "ringName",
+      "type": "text",
+      "default": "Nico",
+      "maxLength": 20,
+      "label": {
+        "en": "Ring name",
+        "de": "Ringname",
+        "es": "Nombre de combate",
+        "fr": "Nom de ring",
+        "it": "Nome sul ring",
+        "pt-BR": "Nome no ringue",
+        "nl": "Ringnaam",
+        "pl": "Pseudonim",
+        "tr": "Ring adı",
+        "ar": "اسم الحلبة",
+        "id": "Nama ring",
+        "ja": "リングネーム",
+        "ko": "링 네임",
+        "th": "ชื่อบนสังเวียน",
+        "vi": "Tên thi đấu",
+        "zh-TW": "擂台名"
+      }
+    },
+    {
+      "key": "rounds",
+      "type": "number",
+      "default": 3,
+      "min": 1,
+      "max": 3,
+      "step": 1,
+      "label": {
+        "en": "Rounds per bout",
+        "de": "Runden pro Kampf",
+        "es": "Asaltos por combate",
+        "fr": "Reprises par combat",
+        "it": "Riprese per incontro",
+        "pt-BR": "Rounds por luta",
+        "nl": "Ronden per partij",
+        "pl": "Rundy na walkę",
+        "tr": "Maç başına raund",
+        "ar": "الجولات في النزال",
+        "id": "Ronde per laga",
+        "ja": "試合のラウンド数",
+        "ko": "경기당 라운드",
+        "th": "จำนวนยกต่อไฟต์",
+        "vi": "Số hiệp mỗi trận",
+        "zh-TW": "每場回合數"
+      }
+    },
+    {
+      "key": "roundSeconds",
+      "type": "number",
+      "default": 30,
+      "min": 20,
+      "max": 60,
+      "step": 5,
+      "label": {
+        "en": "Seconds per round",
+        "de": "Sekunden pro Runde",
+        "es": "Segundos por asalto",
+        "fr": "Secondes par reprise",
+        "it": "Secondi per ripresa",
+        "pt-BR": "Segundos por round",
+        "nl": "Seconden per ronde",
+        "pl": "Sekundy na rundę",
+        "tr": "Raund süresi (sn)",
+        "ar": "ثواني الجولة",
+        "id": "Detik per ronde",
+        "ja": "ラウンドの秒数",
+        "ko": "라운드당 초",
+        "th": "วินาทีต่อยก",
+        "vi": "Số giây mỗi hiệp",
+        "zh-TW": "每回合秒數"
+      }
+    },
+    {
+      "key": "crossFrames",
+      "type": "number",
+      "default": 16,
+      "min": 12,
+      "max": 26,
+      "step": 1,
+      "label": {
+        "en": "Cross windup (frames)",
+        "de": "Ausholen zur Geraden (Frames)",
+        "es": "Preparación del directo (fotogramas)",
+        "fr": "Armement du direct (images)",
+        "it": "Caricamento del diretto (fotogrammi)",
+        "pt-BR": "Preparação do direto (quadros)",
+        "nl": "Aanzet directe (frames)",
+        "pl": "Przygotowanie prawego (klatki)",
+        "tr": "Arka düz hazırlığı (kare)",
+        "ar": "تحضير المستقيمة (إطارات)",
+        "id": "Persiapan pukulan lurus (bingkai)",
+        "ja": "ストレートの予備動作（フレーム）",
+        "ko": "스트레이트 준비 프레임",
+        "th": "เฟรมเตรียมหมัดตรง",
+        "vi": "Số khung hình chuẩn bị đấm thẳng",
+        "zh-TW": "直拳起手幀數"
+      }
+    },
+    {
+      "key": "bodyDrain",
+      "type": "number",
+      "default": 18,
+      "min": 6,
+      "max": 30,
+      "step": 2,
+      "label": {
+        "en": "Stamina lost per body shot",
+        "de": "Ausdauerverlust je Körpertreffer",
+        "es": "Energía perdida por golpe al cuerpo",
+        "fr": "Endurance perdue par coup au corps",
+        "it": "Energia persa per colpo al corpo",
+        "pt-BR": "Fôlego perdido por golpe no corpo",
+        "nl": "Conditieverlies per lichaamstreffer",
+        "pl": "Utrata sił po ciosie w tułów",
+        "tr": "Gövde darbesi başına enerji kaybı",
+        "ar": "الطاقة المفقودة مع ضربة الجسم",
+        "id": "Stamina hilang per pukulan badan",
+        "ja": "ボディ1発のスタミナ消費量",
+        "ko": "보디 한 방당 체력 손실",
+        "th": "แรงที่เสียเมื่อโดนหมัดลำตัว",
+        "vi": "Thể lực mất khi trúng đòn vào thân",
+        "zh-TW": "挨一記身體拳損失的耐力"
+      }
+    },
+    {
+      "key": "recovery",
+      "type": "number",
+      "default": 20,
+      "min": 12,
+      "max": 32,
+      "step": 2,
+      "label": {
+        "en": "Stamina recovery per second",
+        "de": "Ausdauer pro Sekunde",
+        "es": "Energía recuperada por segundo",
+        "fr": "Endurance récupérée par seconde",
+        "it": "Energia recuperata al secondo",
+        "pt-BR": "Fôlego recuperado por segundo",
+        "nl": "Herstel per seconde",
+        "pl": "Odzyskiwanie sił na sekundę",
+        "tr": "Saniyede yenilenen enerji",
+        "ar": "استعادة الطاقة في الثانية",
+        "id": "Pemulihan stamina per detik",
+        "ja": "毎秒のスタミナ回復量",
+        "ko": "초당 체력 회복량",
+        "th": "แรงที่ฟื้นต่อวินาที",
+        "vi": "Thể lực hồi mỗi giây",
+        "zh-TW": "每秒回復耐力"
+      }
+    },
+    {
+      "key": "rivalPressure",
+      "type": "select",
+      "default": "pro",
+      "options": [
+        {
+          "value": "club",
+          "label": {
+            "en": "Club",
+            "de": "Verein",
+            "es": "Club",
+            "fr": "Club",
+            "it": "Dilettante",
+            "pt-BR": "Clube",
+            "nl": "Club",
+            "pl": "Klubowy",
+            "tr": "Kulüp",
+            "ar": "النادي",
+            "id": "Klub",
+            "ja": "クラブ",
+            "ko": "동호인",
+            "th": "สมัครเล่น",
+            "vi": "Câu lạc bộ",
+            "zh-TW": "業餘"
+          }
+        },
+        {
+          "value": "pro",
+          "label": {
+            "en": "Pro",
+            "de": "Profi",
+            "es": "Profesional",
+            "fr": "Pro",
+            "it": "Professionista",
+            "pt-BR": "Profissional",
+            "nl": "Prof",
+            "pl": "Zawodowy",
+            "tr": "Profesyonel",
+            "ar": "محترف",
+            "id": "Profesional",
+            "ja": "プロ",
+            "ko": "프로",
+            "th": "อาชีพ",
+            "vi": "Chuyên nghiệp",
+            "zh-TW": "職業"
+          }
+        },
+        {
+          "value": "elite",
+          "label": {
+            "en": "Elite",
+            "de": "Elite",
+            "es": "Élite",
+            "fr": "Élite",
+            "it": "Élite",
+            "pt-BR": "Elite",
+            "nl": "Topklasse",
+            "pl": "Elita",
+            "tr": "Elit",
+            "ar": "النخبة",
+            "id": "Elite",
+            "ja": "エリート",
+            "ko": "최정상",
+            "th": "ระดับโลก",
+            "vi": "Đỉnh cao",
+            "zh-TW": "菁英"
+          }
+        }
+      ],
+      "label": {
+        "en": "Rival pace",
+        "de": "Tempo der Gegner",
+        "es": "Ritmo del rival",
+        "fr": "Rythme adverse",
+        "it": "Ritmo rivale",
+        "pt-BR": "Ritmo do rival",
+        "nl": "Tempo tegenstander",
+        "pl": "Tempo rywala",
+        "tr": "Rakip temposu",
+        "ar": "وتيرة الخصم",
+        "id": "Tempo lawan",
+        "ja": "相手のペース",
+        "ko": "상대 속도",
+        "th": "จังหวะคู่ชก",
+        "vi": "Nhịp đối thủ",
+        "zh-TW": "對手節奏"
+      }
+    },
+    {
+      "key": "coach",
+      "type": "boolean",
+      "default": true,
+      "label": {
+        "en": "Corner tips",
+        "de": "Trainertipps",
+        "es": "Consejos",
+        "fr": "Conseils du coin",
+        "it": "Consigli",
+        "pt-BR": "Dicas do córner",
+        "nl": "Coachtips",
+        "pl": "Rady trenera",
+        "tr": "Köşe tavsiyeleri",
+        "ar": "نصائح المدرب",
+        "id": "Kiat pelatih",
+        "ja": "セコンドの助言",
+        "ko": "코치 조언",
+        "th": "คำแนะนำ",
+        "vi": "Mẹo của HLV",
+        "zh-TW": "教練提示"
+      }
+    },
+    {
+      "key": "tell",
+      "label": {
+        "en": "Shoulder tell",
+        "de": "Schultersignal",
+        "es": "Señal del hombro",
+        "fr": "Signal de l’épaule",
+        "it": "Segnale della spalla",
+        "pt-BR": "Sinal do ombro",
+        "nl": "Schoudersignaal",
+        "pl": "Sygnał barku",
+        "tr": "Omuz işareti",
+        "ar": "إشارة الكتف",
+        "id": "Isyarat bahu",
+        "ja": "肩の予備動作",
+        "ko": "어깨 신호",
+        "th": "สัญญาณจากไหล่",
+        "vi": "Dấu hiệu ở vai",
+        "zh-TW": "肩膀預兆"
+      },
+      "type": "select",
+      "options": [
+        {
+          "value": "rise",
+          "label": {
+            "en": "Shoulder rises",
+            "de": "Schulter hebt sich",
+            "es": "Sube el hombro",
+            "fr": "Épaule levée",
+            "it": "Spalla alta",
+            "pt-BR": "Ombro sobe",
+            "nl": "Schouder omhoog",
+            "pl": "Bark w górę",
+            "tr": "Omuz yükselir",
+            "ar": "يرتفع الكتف",
+            "id": "Bahu naik",
+            "ja": "肩を上げる",
+            "ko": "어깨 올리기",
+            "th": "ยกไหล่",
+            "vi": "Nâng vai",
+            "zh-TW": "抬肩"
+          }
+        },
+        {
+          "value": "dip",
+          "label": {
+            "en": "Shoulder drops",
+            "de": "Schulter senkt sich",
+            "es": "Baja el hombro",
+            "fr": "Épaule abaissée",
+            "it": "Spalla bassa",
+            "pt-BR": "Ombro desce",
+            "nl": "Schouder omlaag",
+            "pl": "Bark w dół",
+            "tr": "Omuz düşer",
+            "ar": "ينخفض الكتف",
+            "id": "Bahu turun",
+            "ja": "肩を下げる",
+            "ko": "어깨 내리기",
+            "th": "ลดไหล่",
+            "vi": "Hạ vai",
+            "zh-TW": "沉肩"
+          }
+        }
+      ],
+      "default": "rise"
+    },
+    {
+      "key": "counterBonus",
+      "label": {
+        "en": "Extra points for a clean counter",
+        "de": "Zusatzpunkte für einen sauberen Konter",
+        "es": "Puntos extra por un contragolpe limpio",
+        "fr": "Bonus de contre net",
+        "it": "Punti extra per un contrattacco pulito",
+        "pt-BR": "Pontos extras por contra-ataque limpo",
+        "nl": "Extra punten voor een zuivere counter",
+        "pl": "Dodatkowe punkty za czystą kontrę",
+        "tr": "Temiz kontra için ek puan",
+        "ar": "نقاط إضافية للهجمة المرتدة النظيفة",
+        "id": "Poin tambahan untuk serangan balik bersih",
+        "ja": "クリーンカウンターの追加点",
+        "ko": "정확한 카운터 추가 점수",
+        "th": "คะแนนพิเศษเมื่อสวนเข้าเป้า",
+        "vi": "Điểm thưởng cho đòn phản công chính xác",
+        "zh-TW": "乾淨反擊加分"
+      },
+      "type": "number",
+      "min": 0,
+      "max": 5,
+      "step": 1,
+      "default": 2
+    },
+    {
+      "key": "rain",
+      "type": "boolean",
+      "label": {
+        "en": "Rain at dusk",
+        "de": "Regen in der Dämmerung",
+        "es": "Lluvia al anochecer",
+        "fr": "Pluie au crépuscule",
+        "it": "Pioggia al tramonto",
+        "pt-BR": "Chuva ao anoitecer",
+        "nl": "Regen bij schemerlicht",
+        "pl": "Deszcz o zmierzchu",
+        "tr": "Alacakaranlıkta yağmur",
+        "ar": "مطر عند الغسق",
+        "id": "Hujan saat senja",
+        "ja": "夕暮れの雨",
+        "ko": "해 질 녘의 비",
+        "th": "ฝนยามพลบค่ำ",
+        "vi": "Mưa lúc hoàng hôn",
+        "zh-TW": "黃昏雨景"
+      },
+      "default": false
+    },
+    {
+      "key": "scoreSheet",
+      "type": "text",
+      "label": {
+        "en": "Advanced cue sheet edits (JSON) · leave blank to use cues.json",
+        "de": "Erweiterte Anpassungen am Tonplan (JSON) · leer lassen für cues.json",
+        "es": "Edición avanzada de señales de sonido (JSON) · dejar vacío para usar cues.json",
+        "fr": "Modifications avancées de la feuille de repérage (JSON) · laisser vide pour utiliser cues.json",
+        "it": "Modifiche avanzate alla scaletta audio (JSON) · lascia vuoto per usare cues.json",
+        "pt-BR": "Edição avançada das entradas de áudio (JSON) · deixe em branco para usar cues.json",
+        "nl": "Geavanceerde aanpassingen aan het geluidsschema (JSON) · houd leeg voor cues.json",
+        "pl": "Zaawansowana edycja listy wejść audio (JSON) · zostaw puste, aby użyć cues.json",
+        "tr": "Gelişmiş ses çizelgesi düzenlemeleri (JSON) · cues.json için boş bırakın",
+        "ar": "تعديلات متقدمة على جدول إشارات الصوت (JSON) · اترك الحقل فارغًا لاستخدام cues.json",
+        "id": "Suntingan lanjutan untuk penanda audio (JSON) · kosongkan untuk memakai cues.json",
+        "ja": "音響キューシートの詳細編集（JSON）· 空欄で cues.json を使用",
+        "ko": "오디오 큐시트 고급 편집(JSON) · 비워 두면 cues.json 사용",
+        "th": "แก้ไขคิวเสียงขั้นสูง (JSON) · เว้นว่างเพื่อใช้ cues.json",
+        "vi": "Chỉnh sửa nâng cao bảng tín hiệu âm thanh (JSON) · để trống để dùng cues.json",
+        "zh-TW": "進階音效提示表編輯 (JSON) · 留空即使用 cues.json"
+      },
+      "default": "",
+      "maxLength": 8192
+    }
+  ],
+  "assets": [
+    {
+      "kind": "texture",
+      "key": "swallow",
+      "path": "assets/swallow.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "data",
+      "key": "exchange_cues",
+      "path": "assets/cues.json",
+      "source": "Genflick cue timing data",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "skin",
+      "path": "assets/skin.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "quayside",
+      "path": "assets/quayside.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "gallery",
+      "path": "assets/gallery.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "portraits",
+      "path": "assets/portraits.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "hide",
+      "path": "assets/hide.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    }
+  ]
+}

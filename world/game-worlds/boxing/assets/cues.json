@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "score": { "key": "music_southpaw", "gain": 0.43, "seconds": 40 },
+  "rain": { "key": "rain_canvas", "gain": 0.33, "seconds": 9 },
+  "gallery": { "key": "ambience_quay", "gain": 0.37, "seconds": 8 },
+  "applause": { "key": "ambience_roar", "gain": 0.27, "seconds": 11.5 },
+  "bell": { "key": "bell", "gain": 0.84 },
+  "effort": { "key": "breath_snap", "gain": 0.35 },
+  "exhale": { "key": "breath_power", "gain": 0.34 },
+  "recovery": { "key": "breath_rest", "gain": 0.38 },
+  "grip": { "key": "boot_grip", "gain": 0.21 },
+  "footfall": { "key": "boot_step", "gain": 0.19 },
+  "cloth": { "key": "kit_pull", "gain": 0.3 },
+  "rope": { "key": "rope_yield", "gain": 0.4 },
+  "windup": { "key": "cuff", "gain": 0.31 },
+  "slip": { "key": "rush", "gain": 0.45 },
+  "clinch": { "key": "guard", "gain": 0.28 },
+  "guard": { "key": "guard", "gain": 0.54 },
+  "jab": { "key": "leather", "gain": 0.76 },
+  "cross": { "key": "guard", "gain": 0.91 },
+  "body": { "key": "ribs", "gain": 0.9 },
+  "counter": { "key": "leather", "gain": 0.99 }
+}
